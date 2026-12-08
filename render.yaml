@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: hkdse-pastpaper-system
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: CLOUD_MODE
+        value: "true"
+      - key: R2_BUCKET_NAME
+        value: hkdse-pastpapers
+      - key: R2_ACCOUNT_ID
+        sync: false
+      - key: R2_ACCESS_KEY_ID
+        sync: false
+      - key: R2_SECRET_ACCESS_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

@@ -1,0 +1,12 @@
+venv/
+tools/
+data/
+past_papers/
+dist_desktop/
+dist_cloud/
+desktop/
+frontend/node_modules/
+frontend/dist/
+.env
+*.pyc
+__pycache__/
